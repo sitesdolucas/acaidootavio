@@ -60,7 +60,7 @@ input,textarea,select{width:100%;min-height:46px;border-radius:12px;border:1px s
 <main class="w" id="cardapio"></main>
 <section class="w"><div class="info">
 <div class="box"><h3>Horário</h3><div id="hrs"></div></div>
-<div class="box"><h3>Onde estamos</h3><p style="margin:0 0 10px">Estrada Bacaxá–Palmital · Retiro, Saquarema – RJ</p><a id="map" target="_blank" rel="noopener"><button class="btn ghost">Abrir no mapa</button></a></div>
+<div class="box"><h3>Onde estamos</h3><p style="margin:0 0 10px">Rua Maria Bernardino de Nazareth, 595 · Retiro, Saquarema – RJ</p><a id="map" target="_blank" rel="noopener"><button class="btn ghost">Abrir no mapa</button></a></div>
 </div></section>
 <footer>Açaí e Hambúrguer do Otávio · Saquarema – RJ<br>Cardápio de demonstração: itens e preços ilustrativos.</footer>
 <div class="bar" id="bar"><div class="w"><div><b id="bq"></b><br><span id="bt" class="pr"></span></div><button class="btn" id="ver">Ver pedido</button></div></div>
@@ -79,8 +79,8 @@ input,textarea,select{width:100%;min-height:46px;border-radius:12px;border:1px s
 </div></div>
 <script>
 {
-const ZAP="5522992067301",TAXA=0,MAPQ="Açaí e Hambúrguer do Otávio, Estr. Bacaxá Palmital, Saquarema RJ";
-const H={"0": ["18:00", "23:40"], "1": ["15:30", "22:40"], "2": ["15:30", "22:40"], "3": null, "4": ["15:30", "22:40"], "5": ["15:30", "23:40"], "6": ["14:00", "23:40"]};
+const ZAP="5522992067301",TAXA=0,MAPQ="Açaí e Hambúrguer do Otávio, Rua Maria Bernardino de Nazareth 595, Saquarema RJ";
+const H={"0": ["18:00", "23:40"], "1": ["15:30", "22:40"], "2": ["15:30", "22:40"], "3": null, "4": ["15:30", "22:40"], "5": ["15:30", "23:40"], "6": ["16:30", "23:40"]};
 const M=[{"c": "Açaí", "n": "Açaí 300 ml", "d": "Com 3 acompanhamentos à escolha", "p": 15, "e": "🍇"}, {"c": "Açaí", "n": "Açaí 500 ml", "d": "Com 4 acompanhamentos à escolha", "p": 22, "e": "🍇", "tag": "Mais pedido"}, {"c": "Açaí", "n": "Açaí 700 ml", "d": "Com 5 acompanhamentos à escolha", "p": 28, "e": "🍇"}, {"c": "Hambúrgueres", "n": "X-Burger", "d": "Pão, carne, queijo e molho da casa", "p": 18, "e": "🍔"}, {"c": "Hambúrgueres", "n": "X-Bacon", "d": "Pão, carne, queijo, bacon e salada", "p": 23, "e": "🍔"}, {"c": "Hambúrgueres", "n": "X-Tudo", "d": "Carne, bacon, ovo, presunto, queijo e salada", "p": 25, "de": 28, "e": "🍔", "tag": "Promoção"}, {"c": "Acompanhamentos", "n": "Batata frita", "d": "Porção crocante", "p": 15, "e": "🍟"}, {"c": "Bebidas", "n": "Refrigerante lata", "d": "350 ml", "p": 6, "e": "🥤"}];
 const $=i=>document.getElementById(i),brl=v=>"R$ "+v.toFixed(2).replace(".",",");
 const W=["Domingo","Segunda","Terça","Quarta","Quinta","Sexta","Sábado"];
